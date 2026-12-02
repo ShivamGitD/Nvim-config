@@ -5,7 +5,7 @@ return {
     opts = {
       formatters_by_ft = {
         python = { "ruff_format", "ruff_organize_imports" },
-        svelte = { "prettierd" },
+        svelte = { "prettier" },
         html = { "prettierd" },
         htmldjango = { "prettierd" },
         scss = { "prettierd" },
