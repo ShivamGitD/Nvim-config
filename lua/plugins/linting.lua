@@ -5,6 +5,11 @@ return {
     opts = {
       linters_by_ft = {
         ["*"] = {},
+        javascript = { "oxlint" },
+        javascriptreact = { "oxlint" },
+        typescript = { "oxlint" },
+        typescriptreact = { "oxlint" },
+        svelte = { "oxlint" },
         -- other filetypes...
       },
     },

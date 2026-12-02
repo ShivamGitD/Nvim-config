@@ -5,15 +5,6 @@ return {
     "neovim/nvim-lspconfig",
     opts = {
       servers = {
-        oxlint = {
-          filetypes = {
-            "javascript",
-            "javascriptreact",
-            "typescript",
-            "typescriptreact",
-            "svelte",
-          },
-        },
         tailwindcss = {
           settings = {
             tailwindCSS = {
