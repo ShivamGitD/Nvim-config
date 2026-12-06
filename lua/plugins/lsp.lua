@@ -5,6 +5,7 @@ return {
     "neovim/nvim-lspconfig",
     opts = {
       servers = {
+        oxlint = { enabled = false },
         tailwindcss = {
           settings = {
             tailwindCSS = {
