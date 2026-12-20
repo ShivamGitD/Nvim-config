@@ -52,3 +52,12 @@ vim.api.nvim_create_autocmd("FileType", {
     vim.bo.autoindent = true
   end,
 })
+
+vim.api.nvim_create_autocmd("VimLeavePre", {
+  group = vim.api.nvim_create_augroup("stop_prettierd_on_exit", { clear = true }),
+  callback = function()
+    if vim.fn.executable("prettierd") == 1 then
+      vim.fn.system({ "prettierd", "stop" })
+    end
+  end,
+})

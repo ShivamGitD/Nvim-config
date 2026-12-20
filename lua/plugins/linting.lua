@@ -10,6 +10,9 @@ return {
         typescript = { "oxlint" },
         typescriptreact = { "oxlint" },
         svelte = { "oxlint" },
+        sh = { "shellcheck" },
+        bash = { "shellcheck" },
+        dockerfile = { "hadolint" },
         -- other filetypes...
       },
     },
