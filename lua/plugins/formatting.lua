@@ -17,6 +17,7 @@ return {
         typescript = { "biome" },
         javascriptreact = { "biome" },
         typescriptreact = { "biome" },
+        toml = { "taplo" },
       },
     },
   },
